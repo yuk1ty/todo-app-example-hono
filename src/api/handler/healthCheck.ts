@@ -6,4 +6,8 @@ app.get("/", (c) => {
   return c.newResponse(null, 204);
 });
 
-export default app;
+const router = new Hono();
+
+router.route("/hc", app);
+
+export default router;

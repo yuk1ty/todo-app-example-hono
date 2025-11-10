@@ -1,9 +1,9 @@
 import { serve } from "@hono/node-server";
-import router from "./api/router/router";
+import routers from "./api/routers/router";
 
 serve(
   {
-    fetch: router.fetch,
+    fetch: routers.fetch,
     port: 3001,
   },
   (info) => {
